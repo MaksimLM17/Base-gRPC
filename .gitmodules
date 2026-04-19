@@ -1,0 +1,9 @@
+[submodule "Lib-learning"]
+	path = Lib-learning
+	url = https://github.com/MaksimLM17/Lib-learning.git
+[submodule "Order-Service"]
+	path = Order-Service
+	url = https://github.com/MaksimLM17/Order-Service.git
+[submodule "Warehouse-Service"]
+	path = Warehouse-Service
+	url = https://github.com/MaksimLM17/Warehouse-Service.git
